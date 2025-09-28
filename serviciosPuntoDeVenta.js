@@ -1,18 +1,36 @@
-calcularValorDescuento = function (monto, porcentajeDescuento) {
-    let descuento = (monto * porcentajeDescuento) / 100;
-    return descuento;
+calcularValorDescuento = function (valorSubtotal, cantidad) {
+    let descuento;
+    if (cantidad < 3) {
+        descuento = 0;// (monto * porcentajeDescuento) / 100;
+    } else {
+        if (cantidad > 2 && cantidad < 6) {
+            descuento = (valorSubtotal * 3) / 100;
+        } else {
+            if (cantidad > 5 && cantidad < 12) {
+                descuento = (valorSubtotal * 4) / 100;
+            } else {
+                if (cantidad > 11) {
+                    descuento = (valorSubtotal * 5) / 100;
+                }
+            }
+        }
+    }
+    valorDescuento = parseFloat(descuento);
+    return valorDescuento;
 }
 calcularIva = function (monto) {
     let iva = monto * 12 / 100;
-    iva = iva.toFixed(3);
-    return iva;
-
+    valorIVA = parseFloat(iva);
+    return valorIVA;
 }
 calcularSubtotal = function (precio, cantidad) {
-    subtotal = precio * cantidad;
-    return subtotal;
+    valorSubtotal = parseFloat(precio) * parseInt(cantidad);
+    return valorSubtotal;
 }
-calcularTotal = function (subtotal, descuento, iva) {
-    let total = subtotal - descuento + iva;
-    return total;
+calcularTotal = function (monto, valorIVA) {
+    let total;
+    total = 0;
+    valorTotal = parseFloat(monto) + parseFloat(valorIVA);
+    valorTotal=valorTotal.toFixed(2)
+    return valorTotal;
 }

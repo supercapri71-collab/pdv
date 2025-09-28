@@ -1,8 +1,8 @@
+</html>
 <!DOCTYPE html>
 <html>
 
 <head>
-    <h1 class="titulo"> PUNTO DE VENTA </h1>
     <script src="utilitarios.js"></script>
     <script src="serviciosPuntoDeVenta.js"></script>
     <script src="puntoDeVenta.js"></script>
@@ -10,39 +10,57 @@
 </head>
 
 <body>
-    <div class="ingresoDatos">
-        <h3 class="tituloCampo">Ingrese el nombre del producto</h3>
-        <input class="cajaTexto" type="text" id="txtProducto" />
+
+    <div class="principal">
+        <div class="logoEscuela">
+            <img src="James01.png" width="400px" height="300px">
+        </div>
+
+        <div class="contenedorInfo">
+            <h1 class="titulo"> PUNTO DE VENTA </h1>
+            <div class="ingresoDatos">
+                <h3 class="tituloCampo">PRODUCTO</h3>
+                <input class="cajaTexto" type="text" id="txtProducto" />
+                <h3 id="error1"></h3>
+            </div>
+            <div class="ingresoDatos">
+                <h3 class="tituloCampo">CANTIDAD</h3>
+                <input class="cajaTexto" type="text" id="txtCantidad" />
+                  <h3 id="error2"></h3>
+            </div>
+            <div class="ingresoDatos">
+                <h3 class="tituloCampo">PRECIO</h3>
+                <input class="cajaTexto" type="text" id="txtPrecio" />
+                  <h3 id="error3"></h3>
+            </div>
+            <div class="contenedorBoton">
+                <input class="estiloBoton" type="button" value="CALCULAR TOTAL" onclick="calcularValorTotal()" />
+                <input class="estiloBoton" type="button" value="LIMPIAR INFORM" onclick="limpiar()" />
+            </div>
+        </div>
+
+        <div class="contenidoResultado">
+            <div class="tituloSubtotal">
+                <h3 class="subtitulo">Subtotal: </h3>
+                <h2 class="subtitulo" id="infoTotal"> 0.0</h2>
+            </div>
+            <div class="tituloSubtotal1">
+                <h3 class="subtitulo">Descuento: </h3>
+                <h2 class="subtitulo" id="infoTotal1"> 0.0</h2>
+            </div>
+            <div class="tituloSubtotal1">
+                <h3 class="subtitulo">IVA 12% :</h3>
+                <h2 class="subtitulo" id="infoTotal2"> 0.0</h2>
+            </div>
+            <div class="tituloSubtotal1">
+                <h3 class="subtitulo">Total : </h3>
+                <h2 class="subtitulo" id="infoTotal3"> 0.0</h2>
+
+            </div>
+
+        </div>
+
     </div>
-    <div class="ingresoDatos">
-        <h3 class="tituloCampo">Ingrese la cantidad a comprar</h3>
-        <input class="cajaTexto" type="text" id="txtCantidad" />
-    </div>
-    <div class="ingresoDatos">
-        <h3 class="tituloCampo">Ingrese el precio del producto</h3>
-        <input class="cajaTexto" type="text" id="txtPrecio" />
-    </div>
-    <div class="ingresoDatos">
-        <h3 class="tituloCampo">Ingrese el porcentaje de descuento</h3>
-        <input class="cajaTexto" type="text" id="txtPorcentajeDescuento" />
-    </div>
-    <div class="tituloCampo">
-        <h3>Subtotal </h3>
-        <h3 id="lblSubtotal"> 0.0</h3>
-    </div>
-    <div class="tituloCampo">
-        <h3 class="tituloCampo">Descuento </h3>
-        <h3 id="lblDescuento"> 0.0</h3>
-    </div>
-    <div class="tituloCampo">
-        <h3>IVA 12% :  </h3>
-        <h3 id="lblValorIVA"> 0.0</h3>
-    </div>
-    <div class="tituloCampo">
-        <h3>Total : </h3>
-    <h3 id="lblTotal"> 0.0</h3>
-    </div>
-    <input class="estiloBoton" type="button" value="CALCULAR TOTAL" onclick="calcularValorTotal()" />
 
 </body>
 
